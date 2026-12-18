@@ -48,5 +48,14 @@
 </footer>
 
 <script src="app.js"></script>
+<script data-goatcounter="https://acj.goatcounter.com/count"
+        async src="//gc.zgo.at/count.js"></script>
+<script>
+  // GoatCounter: cuenta también la navegación entre secciones (#barrios, #leer-17...)
+  window.addEventListener('hashchange', function () {
+    if (window.goatcounter && window.goatcounter.count)
+      window.goatcounter.count({ path: location.pathname + location.search + location.hash });
+  });
+</script>
 </body>
 </html>
